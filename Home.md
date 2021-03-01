@@ -1,1 +1,6 @@
-Welcome to the auto-naming-screenshot wiki!
+# Auto Naming Screenshot
+
+### これは何
+Blender用のアドオンです。  
+Blender内のスクリーンショットは撮る度にファイル名、保存ディレクトリとオプションを指定しなければいけません。  
+このアドオンはあらかじめ決めておいたファイル名、ディレクトリにスクリーンショットコマンド一つで保存出来るようにします。  
